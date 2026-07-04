@@ -290,3 +290,13 @@ A huge thank you to [@lumpenspace](https://github.com/lumpenspace) for creating 
 ---
 
 **Attribution:** This design system uses and extends components from the [CCRU](https://github.com/lumpenspace/ccru) library by [@lumpenspace](https://github.com/lumpenspace).
+
+---
+
+## 📁 Vendored Copy (added 2026-07-03)
+
+A verbatim snapshot of the CCRU component library now lives in
+[`vendor/ccru/`](vendor/ccru/) — see [`vendor/ccru/UPSTREAM.md`](vendor/ccru/UPSTREAM.md)
+for the commit hash, layout, the never-edit-in-place rule, and the ⚠️ license status
+(upstream has no published license yet — get one before redistributing anything that
+embeds these files).
