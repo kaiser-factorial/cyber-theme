@@ -27,6 +27,11 @@ const files = [
   'mod_theme/components/SHOWCASE.html',
   'mod_theme/components/mod-theme.css',
   'mod_theme/README.md',
+  'dark_primary_theme/components/SHOWCASE.html',
+  'dark_primary_theme/components/REFERENCE.html',
+  'dark_primary_theme/components/support.js',
+  'dark_primary_theme/components/dark-primary-theme.css',
+  'dark_primary_theme/README.md',
 ];
 
 // Directories copied recursively.

@@ -2,7 +2,7 @@
 
 **🌐 Live Site:** [https://kaiser-factorial.github.io/themez/](https://kaiser-factorial.github.io/themez/)
 
-Two complete, portable design systems. Zero dependencies. Pure HTML/CSS.
+Portable design systems. Zero dependencies. Pure HTML/CSS.
 
 ---
 
@@ -25,6 +25,16 @@ Two complete, portable design systems. Zero dependencies. Pure HTML/CSS.
 | **Style** | Dark background, neon glow, monospace, CRT scanlines |
 | **Components** | 14 — Alert, Badge, Button, Spinner, Progress, Timeline, Dialogue, and more |
 | **Docs** | [README](cyber_theme/README.md) · [Theme Guide](cyber_theme/THEME_GUIDE.md) · [Component Strategy](cyber_theme/COMPONENT_STRATEGY.md) |
+
+## 🌑 [Dark Primary Theme](dark_primary_theme/components/SHOWCASE.html) — Curvature as Structure
+
+| | |
+|---|---|
+| **Inspiration** | Primary theme, inverted — "line, not ink" |
+| **Colors** | Blue `#5B93FF` · Red `#FF5A62` · Yellow `#FFD600` · Green `#3BD16F` on `#0A0A0A` |
+| **Style** | 1px hued lines, one swept corner, sinusoid rules, rings for progress, Space Grotesk |
+| **Components** | 40+ — buttons, stats, sequence, transcript, forms, table, tabs, menus, calendar, activity, and more |
+| **Docs** | [README](dark_primary_theme/README.md) · [Class reference](dark_primary_theme/components/REFERENCE.html) |
 
 ---
 
