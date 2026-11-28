@@ -59,5 +59,17 @@ Each theme is a single CSS file. Just include it and use the class names:
 
 ---
 
+## Contributing
+
+Work on a branch and open a pull request — don't push directly to `main`. Every push to `main` rebuilds and deploys the live site (`.github/workflows/deploy.yml`), so `main` should only move by merging a reviewed branch.
+
+```bash
+git switch -c my-change
+# …commit…
+git push -u origin my-change   # then open a PR into main
+```
+
+---
+
 *Built by Kaiser Factorial · [github.com/kaiser-factorial/themez](https://github.com/kaiser-factorial/themez)*
 Deploy trigger Wed Jun 17 03:20:36 PDT 2026
